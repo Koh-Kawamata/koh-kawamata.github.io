@@ -3,11 +3,11 @@
    外部フォントやCDNは使わない。システムフォントのみ。 */
 
 :root {
-  --bg: #f3e9d2;
-  --surface: #fbf4e1;
-  --ink: #2a2115;
-  --muted: #77643f;
-  --line: #cdb27f;
+  --bg: #faf6ec;
+  --surface: #fffdf8;
+  --ink: #262019;
+  --muted: #7d7261;
+  --line: #e3d9c2;
   --accent: #2a2115;
 }
 
@@ -22,19 +22,10 @@ body {
   margin: 0;
   background-color: var(--bg);
   background-image:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.42 0 0 0 0 0.30 0 0 0 0 0.13 0 0 0 0.085 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),
-    radial-gradient(ellipse 78% 55% at 50% 36%, rgba(255, 253, 244, 0.8), rgba(255, 253, 244, 0) 62%),
-    radial-gradient(circle at 20% 26%, rgba(148, 98, 42, 0.28) 0, rgba(148, 98, 42, 0) 34px),
-    radial-gradient(circle at 79% 14%, rgba(140, 92, 38, 0.22) 0, rgba(140, 92, 38, 0) 22px),
-    radial-gradient(circle at 64% 78%, rgba(150, 100, 45, 0.2) 0, rgba(150, 100, 45, 0) 28px),
-    radial-gradient(circle at 33% 88%, rgba(138, 90, 36, 0.18) 0, rgba(138, 90, 36, 0) 18px),
-    radial-gradient(circle at 10% 16%, rgba(190, 140, 68, 0.22), rgba(190, 140, 68, 0) 36%),
-    radial-gradient(circle at 90% 58%, rgba(172, 120, 54, 0.2), rgba(172, 120, 54, 0) 40%),
-    radial-gradient(circle at 44% 112%, rgba(156, 106, 46, 0.24), rgba(156, 106, 46, 0) 55%),
-    linear-gradient(90deg, rgba(122, 82, 34, 0.22), rgba(122, 82, 34, 0) 5%, rgba(122, 82, 34, 0) 95%, rgba(122, 82, 34, 0.22)),
-    radial-gradient(ellipse at center, rgba(0, 0, 0, 0) 40%, rgba(172, 118, 52, 0.3) 80%, rgba(118, 78, 30, 0.44) 100%),
-    linear-gradient(168deg, #faf2dc 0%, #f2e2ba 46%, #e7cb8f 82%, #deb87c 100%);
-  background-attachment: fixed, fixed, fixed, fixed, fixed, fixed, fixed, fixed, fixed, fixed, fixed, fixed;
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.42 0 0 0 0 0.34 0 0 0 0 0.20 0 0 0 0.03 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),
+    radial-gradient(ellipse at center, rgba(0, 0, 0, 0) 58%, rgba(168, 132, 74, 0.07) 100%),
+    linear-gradient(170deg, #fdfbf5 0%, #faf5e9 55%, #f6efdc 100%);
+  background-attachment: fixed, fixed, fixed;
   color: var(--ink);
   font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN",
     "Hiragino Sans", "Noto Sans JP", "Yu Gothic UI", "Yu Gothic", sans-serif;
@@ -53,55 +44,6 @@ a { color: var(--ink); }
 a:hover { color: #000; }
 
 ::selection { background: #1a1a1a; color: #f8f0da; }
-
-/* ---------- Side photos (PC only) ---------- */
-.side-photos { display: none; }
-@media (min-width: 1280px) {
-  .side-photos {
-    display: flex;
-    flex-direction: column;
-    gap: 22px;
-    position: fixed;
-    top: 0;
-    height: 100vh;
-    width: 208px;
-    padding: 28px 0;
-    z-index: 1;
-  }
-  .side-left { left: 26px; }
-  .side-right { right: 26px; }
-  .side-photos figure {
-    margin: 0;
-    flex: 1 1 0;
-    display: flex;
-    flex-direction: column;
-    min-height: 0;
-  }
-  .side-photos img {
-    display: block;
-    width: 100%;
-    flex: 1 1 auto;
-    min-height: 0;
-    object-fit: cover;
-    border-radius: 4px;
-    border: 1px solid var(--line);
-    box-shadow: 0 14px 30px rgba(90, 62, 22, 0.20);
-    filter: sepia(0.22) saturate(1.06) contrast(1.02);
-  }
-  .side-photos figcaption {
-    margin-top: 7px;
-    font-size: 11px;
-    letter-spacing: 0.16em;
-    text-transform: uppercase;
-    color: var(--muted);
-    text-align: center;
-  }
-}
-@media (min-width: 1700px) {
-  .side-photos { width: 264px; }
-  .side-left { left: 44px; }
-  .side-right { right: 44px; }
-}
 
 /* ---------- Header ---------- */
 .site-header {
@@ -173,7 +115,7 @@ a:hover { color: #000; }
   width: 248px;
   height: 248px;
   object-fit: cover;
-  filter: sepia(0.18) saturate(1.05);
+  filter: sepia(0.1) saturate(1.03);
   border-radius: 50%;
   border: 1px solid var(--line);
   background: var(--surface);
@@ -384,7 +326,7 @@ a:hover { color: #000; }
   width: 100%;
   height: auto;
   border-radius: 4px;
-  filter: sepia(0.22) saturate(1.06) contrast(1.02);
+  filter: sepia(0.12) saturate(1.03);
 }
 .photo-item figcaption {
   margin-top: 6px;
