@@ -93,10 +93,53 @@ a:hover { color: #000; }
   letter-spacing: 0.32em;
   color: var(--ink);
 }
+.hero-layout {
+  display: flex;
+  align-items: center;
+  gap: 56px;
+}
+.hero-text { flex: 1 1 auto; min-width: 0; }
+.hero-portrait {
+  flex: 0 0 auto;
+  margin: 0;
+  text-align: center;
+}
+.hero-portrait img {
+  display: block;
+  width: 248px;
+  height: 248px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  padding: 6px;
+  box-shadow: 0 18px 40px rgba(26, 26, 26, 0.10);
+}
+.hero-portrait figcaption {
+  margin-top: 16px;
+  font-size: 13px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+.hero-portrait figcaption span {
+  display: block;
+  margin-top: 2px;
+  font-size: 12px;
+  letter-spacing: 0.32em;
+  text-transform: none;
+  color: var(--muted);
+}
 .hero-lead {
-  margin: 0 0 20px;
-  font-size: 19px;
-  line-height: 2;
+  margin: 0 0 16px;
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1.8;
+}
+.hero-copy {
+  margin: 0 0 24px;
+  font-size: 16px;
+  line-height: 2.1;
+  color: var(--ink);
 }
 .hero-name {
   margin: 0 0 8px;
@@ -275,6 +318,13 @@ a:hover { color: #000; }
 .site-footer .footer-note { letter-spacing: 0.2em; text-transform: uppercase; font-size: 11px; }
 .footer-nav a { color: var(--muted); text-decoration: none; }
 .footer-nav a:hover { color: var(--ink); }
+
+@media (max-width: 760px) {
+  .hero-layout { flex-direction: column-reverse; align-items: flex-start; gap: 40px; }
+  .hero-portrait img { width: 176px; height: 176px; }
+  .hero-portrait { text-align: left; }
+  .hero-portrait figcaption { text-align: left; }
+}
 
 @media (max-width: 560px) {
   .hero { padding: 64px 0 56px; }
