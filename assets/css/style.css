@@ -85,6 +85,12 @@ a:hover { color: #000; }
   line-height: 1.15;
   letter-spacing: 0.02em;
 }
+.hero-theme {
+  margin: 0 0 24px;
+  font-size: 15px;
+  letter-spacing: 0.35em;
+  color: var(--muted);
+}
 .hero-lead {
   margin: 0 0 20px;
   font-size: 19px;
