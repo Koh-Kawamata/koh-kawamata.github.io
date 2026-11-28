@@ -3,11 +3,11 @@
    外部フォントやCDNは使わない。システムフォントのみ。 */
 
 :root {
-  --bg: #fdfcf9;
-  --surface: #ffffff;
+  --bg: #f7f4ee;
+  --surface: #fdfcf8;
   --ink: #262019;
   --muted: #7d7261;
-  --line: #e8e3d5;
+  --line: #e2dccb;
   --accent: #2a2115;
 }
 
