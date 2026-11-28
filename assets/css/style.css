@@ -3,11 +3,11 @@
    外部フォントやCDNは使わない。システムフォントのみ。 */
 
 :root {
-  --bg: #faf6ec;
-  --surface: #fffdf8;
+  --bg: #fdfcf9;
+  --surface: #ffffff;
   --ink: #262019;
   --muted: #7d7261;
-  --line: #e3d9c2;
+  --line: #e8e3d5;
   --accent: #2a2115;
 }
 
@@ -20,12 +20,7 @@ html {
 
 body {
   margin: 0;
-  background-color: var(--bg);
-  background-image:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.42 0 0 0 0 0.34 0 0 0 0 0.20 0 0 0 0.03 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),
-    radial-gradient(ellipse at center, rgba(0, 0, 0, 0) 58%, rgba(168, 132, 74, 0.07) 100%),
-    linear-gradient(170deg, #fdfbf5 0%, #faf5e9 55%, #f6efdc 100%);
-  background-attachment: fixed, fixed, fixed;
+  background: var(--bg);
   color: var(--ink);
   font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN",
     "Hiragino Sans", "Noto Sans JP", "Yu Gothic UI", "Yu Gothic", sans-serif;
