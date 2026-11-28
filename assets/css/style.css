@@ -1,0 +1,275 @@
+/* Minimal Nomad — shared styles
+   白・オフホワイト基調、黒・ダークグレーのタイポグラフィ。
+   外部フォントやCDNは使わない。システムフォントのみ。 */
+
+:root {
+  --bg: #fafaf8;
+  --surface: #ffffff;
+  --ink: #1a1a1a;
+  --muted: #6b6b66;
+  --line: #e4e4de;
+  --accent: #1a1a1a;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN",
+    "Hiragino Sans", "Noto Sans JP", "Yu Gothic UI", "Yu Gothic", sans-serif;
+  font-size: 16px;
+  line-height: 1.9;
+  letter-spacing: 0.02em;
+}
+
+.wrap {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+a { color: var(--ink); }
+a:hover { color: #000; }
+
+::selection { background: #1a1a1a; color: #fafaf8; }
+
+/* ---------- Header ---------- */
+.site-header {
+  padding: 28px 0 20px;
+  border-bottom: 1px solid var(--line);
+}
+.site-header .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px 24px;
+}
+.brand {
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+.site-nav { display: flex; flex-wrap: wrap; gap: 4px 22px; }
+.site-nav a {
+  font-size: 13px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--muted);
+}
+.site-nav a:hover { color: var(--ink); }
+
+/* ---------- Hero ---------- */
+.hero { padding: 96px 0 88px; }
+.eyebrow {
+  margin: 0 0 18px;
+  font-size: 12px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.hero h1 {
+  margin: 0 0 28px;
+  font-size: clamp(44px, 9vw, 76px);
+  font-weight: 300;
+  line-height: 1.15;
+  letter-spacing: 0.02em;
+}
+.hero-lead {
+  margin: 0 0 20px;
+  font-size: 19px;
+  line-height: 2;
+}
+.hero-name {
+  margin: 0 0 8px;
+  font-size: 14px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+.hero-name span { color: var(--muted); margin: 0 6px; }
+.hero-note { margin: 0 0 36px; color: var(--muted); font-size: 15px; }
+.hero-links { display: flex; flex-wrap: wrap; gap: 12px; margin: 0; }
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-block;
+  padding: 12px 26px;
+  border: 1px solid var(--ink);
+  background: var(--ink);
+  color: #fafaf8;
+  font-size: 14px;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+  border-radius: 2px;
+}
+.btn:hover { background: #000; color: #fff; }
+.btn-ghost { background: transparent; color: var(--ink); }
+.btn-ghost:hover { background: var(--ink); color: #fafaf8; }
+
+/* ---------- Sections ---------- */
+.rule {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: 0 auto;
+  max-width: 720px;
+}
+.section { padding: 72px 0; }
+.section-no {
+  margin: 0 0 10px;
+  font-size: 12px;
+  letter-spacing: 0.24em;
+  color: var(--muted);
+}
+.section h2 {
+  margin: 0 0 28px;
+  font-size: 26px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+.section h2 .en {
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-weight: 300;
+}
+.section h3 {
+  margin: 44px 0 14px;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+}
+.section p { margin: 0 0 16px; }
+.section-link { margin-top: 28px; }
+
+/* ---------- Journey ---------- */
+.journey-list { list-style: none; margin: 0; padding: 0; }
+.journey-list li {
+  padding: 22px 0;
+  border-top: 1px solid var(--line);
+}
+.journey-list li:last-child { border-bottom: 1px solid var(--line); }
+.journey-title { margin: 0 0 4px; font-size: 18px; font-weight: 500; }
+.journey-meta { margin: 0; color: var(--muted); font-size: 14px; }
+
+/* ---------- Media ---------- */
+.media-list { list-style: none; margin: 0; padding: 0; }
+.media-list li { padding: 24px 0; border-top: 1px solid var(--line); }
+.media-list li:last-child { border-bottom: 1px solid var(--line); }
+.media-name { margin: 0 0 6px; font-size: 17px; font-weight: 500; }
+.media-list p { margin: 0 0 6px; }
+.media-list p:last-child { margin-bottom: 0; }
+
+/* ---------- Membership ---------- */
+.ekoh-lead { font-size: 18px; line-height: 2; }
+.benefits { list-style: none; margin: 0; padding: 0; counter-reset: benefit; }
+.benefits li {
+  padding: 20px 0 20px 52px;
+  border-top: 1px solid var(--line);
+  position: relative;
+  counter-increment: benefit;
+}
+.benefits li:last-child { border-bottom: 1px solid var(--line); }
+.benefits li::before {
+  content: "0" counter(benefit);
+  position: absolute;
+  left: 0;
+  top: 24px;
+  font-size: 13px;
+  letter-spacing: 0.12em;
+  color: var(--muted);
+}
+.benefit-title { margin: 0 0 4px; font-size: 17px; font-weight: 500; }
+.benefits p { margin: 0; }
+.price { font-size: 30px; font-weight: 300; margin: 0 0 6px; }
+.price span { font-size: 15px; color: var(--muted); }
+.price-note { color: var(--muted); font-size: 14px; }
+.join { margin: 28px 0 10px; }
+.join-note { color: var(--muted); font-size: 14px; }
+.recommended { margin: 0; padding-left: 1.2em; }
+.recommended li { margin-bottom: 6px; }
+
+/* ---------- App cards ---------- */
+.app-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+  margin: 28px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.app-card {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  border-radius: 2px;
+  padding: 22px;
+}
+.app-card h3 { margin: 0 0 6px; font-size: 16px; }
+.app-card p { margin: 0 0 14px; color: var(--muted); font-size: 14px; }
+.app-card .status {
+  display: inline-block;
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+}
+.app-card .status.ready { color: var(--ink); }
+
+/* ---------- Gate ---------- */
+.gate { padding: 96px 0; }
+.gate-box {
+  max-width: 420px;
+  margin: 0 auto;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  padding: 36px 32px;
+  border-radius: 2px;
+}
+.gate-box h1 { margin: 0 0 8px; font-size: 22px; font-weight: 500; }
+.gate-box p { margin: 0 0 20px; color: var(--muted); font-size: 14px; }
+.gate-box label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 13px;
+  letter-spacing: 0.1em;
+}
+.gate-box input[type="password"],
+.gate-box input[type="text"] {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  background: var(--bg);
+  color: var(--ink);
+  font: inherit;
+  font-size: 15px;
+}
+.gate-box input:focus { outline: 2px solid var(--ink); outline-offset: 1px; }
+.gate-error { color: #8b1e1e; font-size: 14px; min-height: 1.6em; margin: 10px 0 0; }
+.gate-box .btn { width: 100%; text-align: center; margin-top: 8px; cursor: pointer; }
+.gate-note { font-size: 13px; color: var(--muted); margin-top: 20px; }
+
+/* ---------- Footer ---------- */
+.site-footer {
+  padding: 48px 0 56px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 13px;
+}
+.site-footer p { margin: 0 0 6px; }
+.site-footer .footer-note { letter-spacing: 0.2em; text-transform: uppercase; font-size: 11px; }
+.footer-nav a { color: var(--muted); text-decoration: none; }
+.footer-nav a:hover { color: var(--ink); }
+
+@media (max-width: 560px) {
+  .hero { padding: 64px 0 56px; }
+  .section { padding: 52px 0; }
+  .benefits li { padding-left: 44px; }
+}
